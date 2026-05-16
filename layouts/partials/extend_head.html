@@ -1,0 +1,128 @@
+<script>
+// 修复暗色模式按钮
+(function() {
+    function fixThemeToggle() {
+        var toggle = document.getElementById('theme-toggle');
+        if (!toggle) {
+            setTimeout(fixThemeToggle, 100);
+            return;
+        }
+        
+        // 移除所有现有事件监听器（通过克隆替换）
+        var newToggle = toggle.cloneNode(true);
+        toggle.parentNode.replaceChild(newToggle, toggle);
+        
+        // 添加新的事件监听器
+        newToggle.addEventListener('click', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            
+            var html = document.documentElement;
+            var currentTheme = html.getAttribute('data-theme');
+            
+            if (currentTheme === 'dark') {
+                html.setAttribute('data-theme', 'light');
+                localStorage.setItem('pref-theme', 'light');
+            } else {
+                html.setAttribute('data-theme', 'dark');
+                localStorage.setItem('pref-theme', 'dark');
+            }
+            
+            console.log('Theme toggled to:', html.getAttribute('data-theme'));
+        });
+        
+        console.log('Theme toggle button fixed');
+    }
+    
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', fixThemeToggle);
+    } else {
+        fixThemeToggle();
+    }
+})();
+</script>
+
+<!-- 一言功能样式 -->
+<style>
+.hitokoto-container {
+    text-align: left;
+    margin-top: 5px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: var(--secondary);
+    font-style: italic;
+    opacity: 0.8;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+@media (min-width: 768px) {
+    .hitokoto-container {
+        max-width: 1120px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .hitokoto-container {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+}
+
+.hitokoto-loading {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border: 2px solid var(--border);
+    border-top-color: var(--primary);
+    border-radius: 50%;
+    animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+</style>
+
+<!-- 一言功能脚本 -->
+<script>
+(function() {
+    function addHitokoto() {
+        var header = document.querySelector('header.header');
+        if (!header) {
+            setTimeout(addHitokoto, 500);
+            return;
+        }
+        
+        if (document.getElementById('hitokoto-container')) return;
+        
+        var container = document.createElement('div');
+        container.id = 'hitokoto-container';
+        container.className = 'hitokoto-container';
+        container.innerHTML = '<div class="hitokoto-loading"></div>';
+        
+        header.parentNode.insertBefore(container, header.nextSibling);
+        
+        fetch('https://v1.hitokoto.cn/?c=d&c=i&c=k&encode=json')
+            .then(function(response) { return response.json(); })
+            .then(function(data) {
+                var html = '「' + data.hitokoto + '」';
+                if (data.from) {
+                    html += ' —— ' + data.from;
+                }
+                container.innerHTML = html;
+            })
+            .catch(function() {
+                container.innerHTML = '✨ 代码如诗，简洁即美 ✨';
+            });
+    }
+    
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', addHitokoto);
+    } else {
+        addHitokoto();
+    }
+})();
+</script>

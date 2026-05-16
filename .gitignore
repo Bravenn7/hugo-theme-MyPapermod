@@ -1,0 +1,14 @@
+# 生成的文件
+/public/
+/resources/
+/.hugo_build.lock
+
+# 备份文件
+/layouts_backup/
+
+# 日志文件
+hugo.log
+
+# 系统文件
+.DS_Store
+Thumbs.db

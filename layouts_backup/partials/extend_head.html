@@ -1,0 +1,192 @@
+<!-- ============================================
+     一言功能样式和脚本
+     ============================================ -->
+<style>
+.hitokoto-container {
+    text-align: left;
+    margin-top: 5px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: var(--secondary);
+    font-style: italic;
+    opacity: 0.8;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+@media (min-width: 768px) {
+    .hitokoto-container {
+        max-width: 1120px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .hitokoto-container {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+}
+
+.hitokoto-loading {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border: 2px solid var(--border);
+    border-top-color: var(--primary);
+    border-radius: 50%;
+    animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+</style>
+
+<script>
+// 一言功能 - 在标题下方显示随机名言
+(function() {
+    function addHitokoto() {
+        const header = document.querySelector('header.header');
+        if (!header) {
+            setTimeout(addHitokoto, 500);
+            return;
+        }
+        
+        if (document.getElementById('hitokoto-container')) return;
+        
+        const container = document.createElement('div');
+        container.id = 'hitokoto-container';
+        container.className = 'hitokoto-container';
+        container.innerHTML = '<div class="hitokoto-loading"></div>';
+        
+        header.parentNode.insertBefore(container, header.nextSibling);
+        
+        fetch('https://v1.hitokoto.cn/?c=d&c=i&c=k&encode=json')
+            .then(response => response.json())
+            .then(data => {
+                let html = `<span class="hitokoto-text">「${data.hitokoto}」</span>`;
+                if (data.from) {
+                    html += `<span class="hitokoto-from">—— ${data.from}</span>`;
+                }
+                container.innerHTML = html;
+            })
+            .catch(error => {
+                console.error('一言加载失败:', error);
+                container.innerHTML = '<span class="hitokoto-text">✨ 代码如诗，简洁即美 ✨</span>';
+            });
+    }
+    
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', addHitokoto);
+    } else {
+        addHitokoto();
+    }
+})();
+</script>
+
+<!-- ============================================
+     字体加载检测 - 优化字体显示，避免白屏
+     ============================================ -->
+<style>
+/* 字体未加载完成时，使用系统字体保证立即显示 */
+body:not(.fonts-loaded) {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+}
+
+/* 字体加载完成后切换 */
+body.fonts-loaded .logo a,
+body.fonts-loaded h1,
+body.fonts-loaded h2,
+body.fonts-loaded h3,
+body.fonts-loaded .post-title,
+body.fonts-loaded .entry-header h2 {
+    font-family: 'TitleFont', sans-serif !important;
+}
+
+body.fonts-loaded .post-content,
+body.fonts-loaded .post-content p,
+body.fonts-loaded .entry-content,
+body.fonts-loaded .description {
+    font-family: 'ContentFont', sans-serif !important;
+}
+</style>
+
+<script>
+// 字体加载检测 - 等待自定义字体加载完成后添加类名
+(function() {
+    // 等待 DOM 加载完成
+    function initFontDetection() {
+        // 使用 FontFaceSet API 检测字体加载
+        if (document.fonts && document.fonts.ready) {
+            document.fonts.ready.then(function() {
+                // 额外延迟一点确保字体已应用
+                setTimeout(function() {
+                    if (document.body) {
+                        document.body.classList.add('fonts-loaded');
+                    }
+                }, 100);
+            }).catch(function() {
+                // 降级：延迟添加类名
+                setTimeout(function() {
+                    if (document.body) {
+                        document.body.classList.add('fonts-loaded');
+                    }
+                }, 500);
+            });
+        } else {
+            // 降级方案：延迟添加类名
+            setTimeout(function() {
+                if (document.body) {
+                    document.body.classList.add('fonts-loaded');
+                }
+            }, 500);
+        }
+    }
+    
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initFontDetection);
+    } else {
+        initFontDetection();
+    }
+})();
+</script>
+
+<!-- ============================================
+     确保明暗切换按钮正常工作
+     ============================================ -->
+<script>
+// 确保主题切换功能正常（防止与其他脚本冲突）
+(function() {
+    // 等待 DOM 加载完成
+    function initThemeToggle() {
+        const themeToggle = document.getElementById('theme-toggle');
+        if (themeToggle && !themeToggle.hasListener) {
+            themeToggle.hasListener = true;
+            // 移除可能存在的旧监听器（通过克隆替换）
+            const newToggle = themeToggle.cloneNode(true);
+            themeToggle.parentNode.replaceChild(newToggle, themeToggle);
+            
+            // 添加新监听器
+            newToggle.addEventListener('click', function(e) {
+                e.preventDefault();
+                const html = document.querySelector('html');
+                if (html.dataset.theme === 'dark') {
+                    html.dataset.theme = 'light';
+                    localStorage.setItem('pref-theme', 'light');
+                } else {
+                    html.dataset.theme = 'dark';
+                    localStorage.setItem('pref-theme', 'dark');
+                }
+            });
+        }
+    }
+    
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initThemeToggle);
+    } else {
+        initThemeToggle();
+    }
+})();
+</script>

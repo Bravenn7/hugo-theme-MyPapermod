@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="zh-cn" dir="auto" data-theme="auto">
+
+<head><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="index, follow">
+<title>hugo主题更新计划 | 橘花小站</title>
+<meta name="keywords" content="更新计划">
+<meta name="description" content="hugo主题更新计划
+更新
+
+ 首页一言功能
+ 菜单栏搜索功能
+ 评论功能
+ 文章页显示目录
+
+调整
+
+ 菜单选项增加分类、标签、关于
+ 页脚增加备案号、运行天数、访问量和访问人数
+ 亮色模式下背景色调整
+ 分类和标签页面的名称字体
+
+修复
+
+ 明暗切换按钮失效
+
+文件结构
+/var/www/myblog/
+├── archetypes
+│   └── default.md
+├── assets
+│   └── css
+│       └── extended
+├── content
+│   ├── posts
+│   │   └── 文章.md
+│   ├── about.md
+│   └── search.md
+├── data
+├── layouts
+│   └── partials
+│       ├── extend_head.html
+│       └── footer.html
+├── layouts_backup
+│   └── partials
+│       ├── comments.htm
+│       ├── extend_head.html
+│       └── footer.html
+├── static
+│   ├── fonts
+│   │   ├── AaGDKBSYMB.woff2
+│   │   └── AaSNKS.woff2
+│   ├── apple-touch-icon.png
+│   ├── favicon-96x96.png
+│   ├── favicon.ico
+│   ├── favicon.svg
+│   ├── robots.txt
+│   ├── web-app-manifest-192x192.png
+│   └── web-app-manifest-512x512.png
+├── themes
+│   └── PaperMod
+│       ├── assets
+│       ├── i18n
+│       ├── images
+│       ├── layouts
+│       ├── go.mod
+│       ├── LICENSE
+│       ├── README.md
+│       └── theme.toml
+├── hugo.log
+└── hugo.toml
+">
+<meta name="author" content="">
+<link rel="canonical" href="http://8.148.153.119/posts/hugo%E4%B8%BB%E9%A2%98%E6%9B%B4%E6%96%B0%E8%AE%A1%E5%88%92/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.bfe81594a5b9dee981cbf9584ec91de8d10a4097b1e718a7b37812a6c9ddeea3.css" integrity="sha256-v&#43;gVlKW53umBy/lYTskd6NEKQJex5xins3gSpsnd7qM=" rel="preload stylesheet" as="style">
+<link rel="icon" href="http://8.148.153.119/favicon.svg">
+<link rel="icon" type="image/png" sizes="16x16" href="http://8.148.153.119/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="http://8.148.153.119/favicon-32x32.png">
+<link rel="apple-touch-icon" href="http://8.148.153.119/apple-touch-icon.png">
+<link rel="mask-icon" href="http://8.148.153.119/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" hreflang="zh-cn" href="http://8.148.153.119/posts/hugo%E4%B8%BB%E9%A2%98%E6%9B%B4%E6%96%B0%E8%AE%A1%E5%88%92/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+    <style>
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --theme: rgb(29, 30, 32);
+                --entry: rgb(46, 46, 51);
+                --primary: rgb(218, 218, 219);
+                --secondary: rgb(155, 156, 157);
+                --tertiary: rgb(65, 66, 68);
+                --content: rgb(196, 196, 197);
+                --code-block-bg: rgb(46, 46, 51);
+                --code-bg: rgb(55, 56, 62);
+                --border: rgb(51, 51, 51);
+                color-scheme: dark;
+            }
+
+            .list {
+                background: var(--theme);
+            }
+
+            .toc {
+                background: var(--entry);
+            }
+        }
+
+    </style>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else if (localStorage.getItem("pref-theme") === "light") {
+       document.querySelector("html").dataset.theme = 'light';
+    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else {
+        document.querySelector("html").dataset.theme = 'light';
+    }
+
+</script><script>
+
+(function() {
+    function fixThemeToggle() {
+        var toggle = document.getElementById('theme-toggle');
+        if (!toggle) {
+            setTimeout(fixThemeToggle, 100);
+            return;
+        }
+        
+        
+        var newToggle = toggle.cloneNode(true);
+        toggle.parentNode.replaceChild(newToggle, toggle);
+        
+        
+        newToggle.addEventListener('click', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            
+            var html = document.documentElement;
+            var currentTheme = html.getAttribute('data-theme');
+            
+            if (currentTheme === 'dark') {
+                html.setAttribute('data-theme', 'light');
+                localStorage.setItem('pref-theme', 'light');
+            } else {
+                html.setAttribute('data-theme', 'dark');
+                localStorage.setItem('pref-theme', 'dark');
+            }
+            
+            console.log('Theme toggled to:', html.getAttribute('data-theme'));
+        });
+        
+        console.log('Theme toggle button fixed');
+    }
+    
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', fixThemeToggle);
+    } else {
+        fixThemeToggle();
+    }
+})();
+</script>
+
+
+<style>
+.hitokoto-container {
+    text-align: left;
+    margin-top: 5px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: var(--secondary);
+    font-style: italic;
+    opacity: 0.8;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+@media (min-width: 768px) {
+    .hitokoto-container {
+        max-width: 1120px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .hitokoto-container {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+}
+
+.hitokoto-loading {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border: 2px solid var(--border);
+    border-top-color: var(--primary);
+    border-radius: 50%;
+    animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+</style>
+
+
+<script>
+(function() {
+    function addHitokoto() {
+        var header = document.querySelector('header.header');
+        if (!header) {
+            setTimeout(addHitokoto, 500);
+            return;
+        }
+        
+        if (document.getElementById('hitokoto-container')) return;
+        
+        var container = document.createElement('div');
+        container.id = 'hitokoto-container';
+        container.className = 'hitokoto-container';
+        container.innerHTML = '<div class="hitokoto-loading"></div>';
+        
+        header.parentNode.insertBefore(container, header.nextSibling);
+        
+        fetch('https://v1.hitokoto.cn/?c=d&c=i&c=k&encode=json')
+            .then(function(response) { return response.json(); })
+            .then(function(data) {
+                var html = '「' + data.hitokoto + '」';
+                if (data.from) {
+                    html += ' —— ' + data.from;
+                }
+                container.innerHTML = html;
+            })
+            .catch(function() {
+                container.innerHTML = '✨ 代码如诗，简洁即美 ✨';
+            });
+    }
+    
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', addHitokoto);
+    } else {
+        addHitokoto();
+    }
+})();
+</script>
+<meta property="og:url" content="http://8.148.153.119/posts/hugo%E4%B8%BB%E9%A2%98%E6%9B%B4%E6%96%B0%E8%AE%A1%E5%88%92/">
+  <meta property="og:site_name" content="橘花小站">
+  <meta property="og:title" content="hugo主题更新计划">
+  <meta property="og:description" content="hugo主题更新计划 更新 首页一言功能 菜单栏搜索功能 评论功能 文章页显示目录 调整 菜单选项增加分类、标签、关于 页脚增加备案号、运行天数、访问量和访问人数 亮色模式下背景色调整 分类和标签页面的名称字体 修复 明暗切换按钮失效 文件结构 /var/www/myblog/ ├── archetypes │ └── default.md ├── assets │ └── css │ └── extended ├── content │ ├── posts │ │ └── 文章.md │ ├── about.md │ └── search.md ├── data ├── layouts │ └── partials │ ├── extend_head.html │ └── footer.html ├── layouts_backup │ └── partials │ ├── comments.htm │ ├── extend_head.html │ └── footer.html ├── static │ ├── fonts │ │ ├── AaGDKBSYMB.woff2 │ │ └── AaSNKS.woff2 │ ├── apple-touch-icon.png │ ├── favicon-96x96.png │ ├── favicon.ico │ ├── favicon.svg │ ├── robots.txt │ ├── web-app-manifest-192x192.png │ └── web-app-manifest-512x512.png ├── themes │ └── PaperMod │ ├── assets │ ├── i18n │ ├── images │ ├── layouts │ ├── go.mod │ ├── LICENSE │ ├── README.md │ └── theme.toml ├── hugo.log └── hugo.toml">
+  <meta property="og:locale" content="zh_cn">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2026-05-16T14:10:45+08:00">
+    <meta property="article:modified_time" content="2026-05-16T14:19:00+08:00">
+    <meta property="article:tag" content="更新计划">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="hugo主题更新计划">
+  <meta name="twitter:description" content="hugo主题更新计划 更新 首页一言功能 菜单栏搜索功能 评论功能 文章页显示目录 调整 菜单选项增加分类、标签、关于 页脚增加备案号、运行天数、访问量和访问人数 亮色模式下背景色调整 分类和标签页面的名称字体 修复 明暗切换按钮失效 文件结构 /var/www/myblog/ ├── archetypes │ └── default.md ├── assets │ └── css │ └── extended ├── content │ ├── posts │ │ └── 文章.md │ ├── about.md │ └── search.md ├── data ├── layouts │ └── partials │ ├── extend_head.html │ └── footer.html ├── layouts_backup │ └── partials │ ├── comments.htm │ ├── extend_head.html │ └── footer.html ├── static │ ├── fonts │ │ ├── AaGDKBSYMB.woff2 │ │ └── AaSNKS.woff2 │ ├── apple-touch-icon.png │ ├── favicon-96x96.png │ ├── favicon.ico │ ├── favicon.svg │ ├── robots.txt │ ├── web-app-manifest-192x192.png │ └── web-app-manifest-512x512.png ├── themes │ └── PaperMod │ ├── assets │ ├── i18n │ ├── images │ ├── layouts │ ├── go.mod │ ├── LICENSE │ ├── README.md │ └── theme.toml ├── hugo.log └── hugo.toml">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position":  1 ,
+      "name": "Posts",
+      "item": "http://8.148.153.119/posts/"
+    }, 
+    {
+      "@type": "ListItem",
+      "position":  2 ,
+      "name": "hugo主题更新计划",
+      "item": "http://8.148.153.119/posts/hugo%E4%B8%BB%E9%A2%98%E6%9B%B4%E6%96%B0%E8%AE%A1%E5%88%92/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "hugo主题更新计划",
+  "name": "hugo主题更新计划",
+  "description": "hugo主题更新计划 更新 首页一言功能 菜单栏搜索功能 评论功能 文章页显示目录 调整 菜单选项增加分类、标签、关于 页脚增加备案号、运行天数、访问量和访问人数 亮色模式下背景色调整 分类和标签页面的名称字体 修复 明暗切换按钮失效 文件结构 /var/www/myblog/ ├── archetypes │ └── default.md ├── assets │ └── css │ └── extended ├── content │ ├── posts │ │ └── 文章.md │ ├── about.md │ └── search.md ├── data ├── layouts │ └── partials │ ├── extend_head.html │ └── footer.html ├── layouts_backup │ └── partials │ ├── comments.htm │ ├── extend_head.html │ └── footer.html ├── static │ ├── fonts │ │ ├── AaGDKBSYMB.woff2 │ │ └── AaSNKS.woff2 │ ├── apple-touch-icon.png │ ├── favicon-96x96.png │ ├── favicon.ico │ ├── favicon.svg │ ├── robots.txt │ ├── web-app-manifest-192x192.png │ └── web-app-manifest-512x512.png ├── themes │ └── PaperMod │ ├── assets │ ├── i18n │ ├── images │ ├── layouts │ ├── go.mod │ ├── LICENSE │ ├── README.md │ └── theme.toml ├── hugo.log └── hugo.toml ",
+  "keywords": [
+    "更新计划"
+  ],
+  "articleBody": "hugo主题更新计划 更新 首页一言功能 菜单栏搜索功能 评论功能 文章页显示目录 调整 菜单选项增加分类、标签、关于 页脚增加备案号、运行天数、访问量和访问人数 亮色模式下背景色调整 分类和标签页面的名称字体 修复 明暗切换按钮失效 文件结构 /var/www/myblog/ ├── archetypes │ └── default.md ├── assets │ └── css │ └── extended ├── content │ ├── posts │ │ └── 文章.md │ ├── about.md │ └── search.md ├── data ├── layouts │ └── partials │ ├── extend_head.html │ └── footer.html ├── layouts_backup │ └── partials │ ├── comments.htm │ ├── extend_head.html │ └── footer.html ├── static │ ├── fonts │ │ ├── AaGDKBSYMB.woff2 │ │ └── AaSNKS.woff2 │ ├── apple-touch-icon.png │ ├── favicon-96x96.png │ ├── favicon.ico │ ├── favicon.svg │ ├── robots.txt │ ├── web-app-manifest-192x192.png │ └── web-app-manifest-512x512.png ├── themes │ └── PaperMod │ ├── assets │ ├── i18n │ ├── images │ ├── layouts │ ├── go.mod │ ├── LICENSE │ ├── README.md │ └── theme.toml ├── hugo.log └── hugo.toml ",
+  "wordCount" : "137",
+  "inLanguage": "zh-cn",
+  "datePublished": "2026-05-16T14:10:45+08:00",
+  "dateModified": "2026-05-16T14:19:00+08:00",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "http://8.148.153.119/posts/hugo%E4%B8%BB%E9%A2%98%E6%9B%B4%E6%96%B0%E8%AE%A1%E5%88%92/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "橘花小站",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "http://8.148.153.119/favicon.svg"
+    }
+  }
+}
+</script>
+</head>
+<body id="top">
+    <header class="header">
+    <nav class="header-nav">
+        <div class="logo">
+            <a href="http://8.148.153.119/" accesskey="h" title="橘花小站 (Alt + H)">橘花小站</a>
+            <div class="logo-switches">
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <ul id="menu" class="menu">
+            <li>
+                <a href="http://8.148.153.119/" title="首页">
+                    <span>首页</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://8.148.153.119/posts/" title="文章">
+                    <span>文章</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://8.148.153.119/categories/" title="分类">
+                    <span>分类</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://8.148.153.119/tags/" title="标签">
+                    <span>标签</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://8.148.153.119/about/" title="关于">
+                    <span>关于</span>
+                </a>
+            </li>
+            <li>
+                <a href="http://8.148.153.119/search/" title="搜索 (Alt &#43; /)" accesskey=/>
+                    <span>搜索</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+<main class="main">
+
+<article class="post-single">
+  <header class="post-header">
+    
+    <h1 class="post-title entry-hint-parent">
+      hugo主题更新计划
+    </h1>
+    <div class="post-meta"><span title='2026-05-16 14:10:45 +0800 CST'>2026-05-16</span>&nbsp;·&nbsp;<span title='2026-05-16 14:19:00 +0800 CST'>(更新于 2026-05-16)</span>
+
+</div>
+  </header> 
+  <div class="post-content md-content"><h2 id="hugo主题更新计划">hugo主题更新计划<a hidden class="anchor" aria-hidden="true" href="#hugo主题更新计划">#</a></h2>
+<h4 id="更新">更新<a hidden class="anchor" aria-hidden="true" href="#更新">#</a></h4>
+<ul>
+<li><input checked="" disabled="" type="checkbox"> 首页一言功能</li>
+<li><input checked="" disabled="" type="checkbox"> 菜单栏搜索功能</li>
+<li><input disabled="" type="checkbox"> 评论功能</li>
+<li><input disabled="" type="checkbox"> 文章页显示目录</li>
+</ul>
+<h4 id="调整">调整<a hidden class="anchor" aria-hidden="true" href="#调整">#</a></h4>
+<ul>
+<li><input checked="" disabled="" type="checkbox"> 菜单选项增加<strong>分类</strong>、<strong>标签</strong>、<strong>关于</strong></li>
+<li><input checked="" disabled="" type="checkbox"> 页脚增加<strong>备案号</strong>、<strong>运行天数</strong>、<strong>访问量</strong>和<strong>访问人数</strong></li>
+<li><input disabled="" type="checkbox"> 亮色模式下背景色调整</li>
+<li><input disabled="" type="checkbox"> 分类和标签页面的名称字体</li>
+</ul>
+<h4 id="修复">修复<a hidden class="anchor" aria-hidden="true" href="#修复">#</a></h4>
+<ul>
+<li><input checked="" disabled="" type="checkbox"> 明暗切换按钮失效</li>
+</ul>
+<h4 id="文件结构">文件结构<a hidden class="anchor" aria-hidden="true" href="#文件结构">#</a></h4>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>/var/www/myblog/
+</span></span><span style="display:flex;"><span>├── archetypes
+</span></span><span style="display:flex;"><span>│   └── default.md
+</span></span><span style="display:flex;"><span>├── assets
+</span></span><span style="display:flex;"><span>│   └── css
+</span></span><span style="display:flex;"><span>│       └── extended
+</span></span><span style="display:flex;"><span>├── content
+</span></span><span style="display:flex;"><span>│   ├── posts
+</span></span><span style="display:flex;"><span>│   │   └── 文章.md
+</span></span><span style="display:flex;"><span>│   ├── about.md
+</span></span><span style="display:flex;"><span>│   └── search.md
+</span></span><span style="display:flex;"><span>├── data
+</span></span><span style="display:flex;"><span>├── layouts
+</span></span><span style="display:flex;"><span>│   └── partials
+</span></span><span style="display:flex;"><span>│       ├── extend_head.html
+</span></span><span style="display:flex;"><span>│       └── footer.html
+</span></span><span style="display:flex;"><span>├── layouts_backup
+</span></span><span style="display:flex;"><span>│   └── partials
+</span></span><span style="display:flex;"><span>│       ├── comments.htm
+</span></span><span style="display:flex;"><span>│       ├── extend_head.html
+</span></span><span style="display:flex;"><span>│       └── footer.html
+</span></span><span style="display:flex;"><span>├── static
+</span></span><span style="display:flex;"><span>│   ├── fonts
+</span></span><span style="display:flex;"><span>│   │   ├── AaGDKBSYMB.woff2
+</span></span><span style="display:flex;"><span>│   │   └── AaSNKS.woff2
+</span></span><span style="display:flex;"><span>│   ├── apple-touch-icon.png
+</span></span><span style="display:flex;"><span>│   ├── favicon-96x96.png
+</span></span><span style="display:flex;"><span>│   ├── favicon.ico
+</span></span><span style="display:flex;"><span>│   ├── favicon.svg
+</span></span><span style="display:flex;"><span>│   ├── robots.txt
+</span></span><span style="display:flex;"><span>│   ├── web-app-manifest-192x192.png
+</span></span><span style="display:flex;"><span>│   └── web-app-manifest-512x512.png
+</span></span><span style="display:flex;"><span>├── themes
+</span></span><span style="display:flex;"><span>│   └── PaperMod
+</span></span><span style="display:flex;"><span>│       ├── assets
+</span></span><span style="display:flex;"><span>│       ├── i18n
+</span></span><span style="display:flex;"><span>│       ├── images
+</span></span><span style="display:flex;"><span>│       ├── layouts
+</span></span><span style="display:flex;"><span>│       ├── go.mod
+</span></span><span style="display:flex;"><span>│       ├── LICENSE
+</span></span><span style="display:flex;"><span>│       ├── README.md
+</span></span><span style="display:flex;"><span>│       └── theme.toml
+</span></span><span style="display:flex;"><span>├── hugo.log
+</span></span><span style="display:flex;"><span>└── hugo.toml
+</span></span></code></pre></div>
+
+  </div>
+
+  <footer class="post-footer">
+    <ul class="post-tags">
+      <li><a href="http://8.148.153.119/tags/%E6%9B%B4%E6%96%B0%E8%AE%A1%E5%88%92/">更新计划</a></li>
+    </ul>
+  </footer>
+</article>
+    </main>
+    <footer class="footer">
+    <div class="footer-inner">
+        
+        <div class="copyright">
+            &copy; 2026 <a href="http://8.148.153.119/">橘花小站</a></div>
+        
+        
+        <div class="icp">
+            <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">
+                鄂ICP备2025103272号
+            </a>
+        </div>
+        
+        
+        <div class="running-days">
+            <span id="running-days"></span>
+        </div>
+        
+        
+        <div class="busuanzi">
+            <span id="busuanzi_container_site_pv">
+                🌐 总访问量 <span id="busuanzi_value_site_pv"></span> 次
+            </span>
+            &nbsp;|&nbsp;
+            <span id="busuanzi_container_site_uv">
+                👤 总访客 <span id="busuanzi_value_site_uv"></span> 人
+            </span>
+        </div>
+        
+        
+        <div class="powered">Powered by <a href="https://gohugo.io/" rel="noopener" target="_blank">Hugo</a> & 
+                <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a></div>
+    </div>
+</footer>
+
+
+<script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+
+
+<script>
+(function() {
+    var startDate = new Date('2025-03-30');
+    var today = new Date();
+    var days = Math.floor((today - startDate) / (1000 * 60 * 60 * 24));
+    var el = document.getElementById('running-days');
+    if (el && days >= 0) {
+        el.innerHTML = '📅 已运行 ' + days + ' 天';
+    }
+})();
+</script>
+
+<style>
+ 
+.footer {
+    margin-top: 2rem;
+    padding: 1.5rem 0;
+}
+
+.footer-inner {
+    max-width: calc(var(--nav-width, 1080px) + var(--gap, 20px) * 2);
+    margin: 0 auto;
+    padding: 0 var(--gap, 20px);
+    text-align: center;
+}
+
+.footer .copyright,
+.footer .icp,
+.footer .running-days,
+.footer .busuanzi,
+.footer .powered {
+    font-size: 12px;
+    line-height: 1.8;
+    color: var(--secondary);
+}
+
+.footer .icp a,
+.footer .powered a {
+    color: var(--secondary);
+    text-decoration: none;
+}
+
+.footer .icp a:hover,
+.footer .powered a:hover {
+    color: var(--primary);
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .footer-inner {
+        padding: 0 var(--gap, 14px);
+    }
+}
+</style>
+</body>
+
+</html>

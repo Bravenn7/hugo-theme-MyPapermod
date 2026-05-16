@@ -1,0 +1,109 @@
+<footer class="footer">
+    <div class="footer-inner">
+        <!-- 版权信息 -->
+        <div class="copyright">
+            &copy; {{ now.Format "2006" }} <a href="{{ .Site.BaseURL }}">{{ .Site.Title }}</a>
+            {{- if .Site.Params.footer.copyright -}}
+                &nbsp;|&nbsp;{{ .Site.Params.footer.copyright | safeHTML }}
+            {{- end -}}
+        </div>
+        
+        <!-- 备案信息 -->
+        {{- with .Site.Params.footer.icp }}
+        <div class="icp">
+            <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">
+                {{ . }}
+            </a>
+        </div>
+        {{- end }}
+        
+        <!-- 网站运行天数 -->
+        {{- with .Site.Params.footer.startDate }}
+        <div class="running-days">
+            <span id="running-days"></span>
+        </div>
+        {{- end }}
+        
+        <!-- 不蒜子访问统计 -->
+        <div class="busuanzi">
+            <span id="busuanzi_container_site_pv">
+                🌐 总访问量 <span id="busuanzi_value_site_pv"></span> 次
+            </span>
+            &nbsp;|&nbsp;
+            <span id="busuanzi_container_site_uv">
+                👤 总访客 <span id="busuanzi_value_site_uv"></span> 人
+            </span>
+        </div>
+        
+        <!-- Powered by 信息 -->
+        <div class="powered">
+            {{- if .Site.Params.footer.poweredby -}}
+                {{ .Site.Params.footer.poweredby | safeHTML }}
+            {{- else -}}
+                Powered by <a href="https://gohugo.io/" rel="noopener" target="_blank">Hugo</a> & 
+                <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
+            {{- end -}}
+        </div>
+    </div>
+</footer>
+
+<!-- 不蒜子统计脚本 -->
+<script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+
+<!-- 网站运行天数脚本 -->
+{{- with .Site.Params.footer.startDate }}
+<script>
+(function() {
+    var startDate = new Date('{{ . }}');
+    var today = new Date();
+    var days = Math.floor((today - startDate) / (1000 * 60 * 60 * 24));
+    var el = document.getElementById('running-days');
+    if (el && days >= 0) {
+        el.innerHTML = '📅 已运行 ' + days + ' 天';
+    }
+})();
+</script>
+{{- end }}
+
+<style>
+/* 页脚样式 */
+.footer {
+    margin-top: 2rem;
+    padding: 1.5rem 0;
+}
+
+.footer-inner {
+    max-width: calc(var(--nav-width, 1080px) + var(--gap, 20px) * 2);
+    margin: 0 auto;
+    padding: 0 var(--gap, 20px);
+    text-align: center;
+}
+
+.footer .copyright,
+.footer .icp,
+.footer .running-days,
+.footer .busuanzi,
+.footer .powered {
+    font-size: 12px;
+    line-height: 1.8;
+    color: var(--secondary);
+}
+
+.footer .icp a,
+.footer .powered a {
+    color: var(--secondary);
+    text-decoration: none;
+}
+
+.footer .icp a:hover,
+.footer .powered a:hover {
+    color: var(--primary);
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .footer-inner {
+        padding: 0 var(--gap, 14px);
+    }
+}
+</style>

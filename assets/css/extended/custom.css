@@ -1,0 +1,144 @@
+/* ============================================
+   字体定义
+   ============================================ */
+
+/* 定义标题字体（第一款：AaGDKBSYMB） */
+@font-face {
+    font-family: 'TitleFont';
+    src: url('/fonts/AaGDKBSYMB.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* 定义内容字体（第二款：AaSNKS） */
+@font-face {
+    font-family: 'ContentFont';
+    src: url('/fonts/AaSNKS.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* ============================================
+   全局字体应用
+   ============================================ */
+
+/* 所有标题使用 TitleFont（包括网站标题、文章标题等） */
+h1, h2, h3, h4, h5, h6,
+.logo a,
+.post-title,
+.entry-header h2,
+.section-title,
+.widget-title,
+.archive-year,
+.paginav .title,
+.post-entry .entry-header h2 {
+    font-family: 'TitleFont', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+}
+
+/* 网站标题单独加强优先级 */
+.logo a {
+    font-family: 'TitleFont', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+}
+
+/* 文章内容使用 ContentFont */
+.post-content,
+.post-content p,
+.entry-content,
+.description,
+.about-description {
+    font-family: 'ContentFont', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif !important;
+}
+
+/* 导航菜单使用内容字体 */
+.menu a,
+.header-nav {
+    font-family: 'ContentFont', sans-serif !important;
+}
+
+/* 保持代码块使用等宽字体 */
+code, pre, .highlight {
+    font-family: 'SF Mono', Monaco, 'Cascadia Code', monospace !important;
+}
+
+/* ============================================
+   字体大小调整
+   ============================================ */
+
+/* 调整网站 Logo 字体大小 */
+.logo a {
+    font-size: 32px !important;
+    font-weight: bold !important;
+}
+
+/* 调整文章列表标题字体大小 */
+.post-entry .entry-header h2 {
+    font-size: 24px !important;
+}
+
+/* 调整文章详情页标题字体大小 */
+.post-title {
+    font-size: 28px !important;
+}
+
+/* 调整文章正文字体大小 */
+.post-content {
+    font-size: 18px !important;
+    line-height: 1.8 !important;
+}
+
+/* 调整二级标题大小 */
+.post-content h2 {
+    font-size: 24px !important;
+    margin-top: 1.5em !important;
+}
+
+/* 调整三级标题大小 */
+.post-content h3 {
+    font-size: 22px !important;
+    margin-top: 1.3em !important;
+}
+
+/* 调整四级标题大小 */
+.post-content h4 {
+    font-size: 20px !important;
+    margin-top: 1.2em !important;
+}
+
+/* 或者同时调整菜单项之间的间距 */
+.menu .menu a {
+    font-size: 20px !important;
+    font-weight: 500 !important;  /* 稍微加粗 */
+    letter-spacing: 0.5px !important;  /* 字间距 */
+}
+
+/* 鼠标悬停效果 */
+.menu a:hover {
+    color: #4CAF50 !important;  /* 悬停变色，可选 */
+}
+
+/* ============================================
+   可选：字体加载优化（避免白屏）
+   ============================================ */
+
+/* 字体未加载完成时，使用系统字体保证立即显示 */
+body:not(.fonts-loaded) {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+}
+
+/* 字体加载完成后切换（配合 JS 使用） */
+body.fonts-loaded .logo a,
+body.fonts-loaded h1,
+body.fonts-loaded h2,
+body.fonts-loaded h3,
+body.fonts-loaded .post-title,
+body.fonts-loaded .entry-header h2 {
+    font-family: 'TitleFont', sans-serif !important;
+}
+
+body.fonts-loaded .post-content,
+body.fonts-loaded .post-content p,
+body.fonts-loaded .entry-content {
+    font-family: 'ContentFont', sans-serif !important;
+}

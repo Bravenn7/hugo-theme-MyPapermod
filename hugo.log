@@ -1,0 +1,654 @@
+port 1313 already in use, attempting to use an available port
+Watching for changes in /var/www/myblog/archetypes, /var/www/myblog/assets, /var/www/myblog/content/posts, /var/www/myblog/data, /var/www/myblog/layouts, /var/www/myblog/static, /var/www/myblog/themes/PaperMod/assets/{css,js}, /var/www/myblog/themes/PaperMod/i18n, /var/www/myblog/themes/PaperMod/layouts/{_markup,_partials,_shortcodes}
+Watching for config changes in /var/www/myblog/hugo.toml
+Start building sites … 
+hugo v0.154.5+extended linux/amd64 BuildDate=2026-01-13T19:59:22Z VendorInfo=ubuntu:0.154.5-1
+
+
+                  │ EN 
+──────────────────┼────
+ Pages            │ 13 
+ Paginator pages  │  0 
+ Non-page files   │  0 
+ Static files     │  0 
+ Processed images │  0 
+ Aliases          │  2 
+ Cleaned          │  0 
+
+Built in 12 ms
+Environment: "development"
+Serving pages from disk
+Running in Fast Render Mode. For full rebuilds on change: hugo server --disableFastRender
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0) 
+Press Ctrl+C to stop
+
+Change detected, rebuilding site (#1).
+2026-05-15 15:59:47.311 +0800
+Source changed /posts/测试文章1.md
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 5 ms
+
+Change detected, rebuilding site (#2).
+2026-05-15 15:59:52.811 +0800
+Source changed /posts/测试文章1.md
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 4 ms
+
+Change detected, rebuilding site (#3).
+2026-05-15 16:00:06.311 +0800
+Source changed /posts/测试文章2.md
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 6 ms
+
+Change detected, rebuilding site (#4).
+2026-05-15 16:00:17.812 +0800
+Source changed /posts/测试文章3.md
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 7 ms
+
+Change detected, rebuilding site (#5).
+2026-05-15 16:02:48.311 +0800
+Source changed /posts/测试文章1.md
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 6 ms
+
+Change detected, rebuilding site (#6).
+2026-05-15 16:02:59.811 +0800
+Source changed /posts/测试文章2.md
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 6 ms
+
+Change detected, rebuilding site (#7).
+2026-05-15 16:03:14.311 +0800
+Source changed /posts/测试文章3.md
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 5 ms
+
+Change of config file detected, rebuilding site (#8).
+2026-05-15 16:04:46.811 +0800
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Rebuilt in 115 ms
+
+Change of config file detected, rebuilding site (#9).
+2026-05-15 16:07:31.811 +0800
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Rebuilt in 143 ms
+adding created directory to watchlist /var/www/myblog/assets/css
+adding created directory to watchlist /var/www/myblog/assets/css/extended
+
+Change detected, rebuilding site (#10).
+2026-05-15 16:46:29.312 +0800
+Asset changed /css
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 11 ms
+
+Change detected, rebuilding site (#11).
+2026-05-15 16:47:50.511 +0800
+Asset changed /css/extended/custom.css
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 12 ms
+
+Change detected, rebuilding site (#12).
+2026-05-15 16:48:29.013 +0800
+Asset changed /css/extended/custom.css
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 11 ms
+adding created directory to watchlist /var/www/myblog/static/fonts
+
+Change of Static files detected, rebuilding site (#13).
+2026-05-15 16:49:17.311 +0800
+Syncing /fonts to /
+
+Change of Static files detected, rebuilding site (#14).
+2026-05-15 16:50:04.312 +0800
+Syncing /fonts/AaGDKBSYMB.woff2 to /
+Syncing /fonts/AaSNKS.woff2 to /
+
+Change of Static files detected, rebuilding site (#15).
+2026-05-15 16:50:06.329 +0800
+Syncing /fonts/AaSNKS.woff2 to /
+
+Change detected, rebuilding site (#16).
+2026-05-15 16:50:09.812 +0800
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Rebuilt in 223 ms
+
+Change detected, rebuilding site (#17).
+2026-05-15 16:52:33.516 +0800
+Asset changed /css/extended/custom.css
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 14 ms
+
+Change detected, rebuilding site (#18).
+2026-05-15 16:56:00.013 +0800
+Asset changed /css/extended/custom.css
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 14 ms
+
+Change detected, rebuilding site (#19).
+2026-05-15 17:01:41.512 +0800
+Asset changed /css/extended/custom.css
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 18 ms
+
+Change detected, rebuilding site (#20).
+2026-05-15 17:04:27.511 +0800
+Asset changed /css/extended/custom.css
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 13 ms
+
+Change detected, rebuilding site (#21).
+2026-05-15 17:07:30.011 +0800
+Asset changed /css/extended/custom.css
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 12 ms
+
+Change detected, rebuilding site (#22).
+2026-05-15 17:08:50.813 +0800
+Asset changed /css/extended/custom.css
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 19 ms
+adding created directory to watchlist /var/www/myblog/layouts/partials
+
+Change detected, rebuilding site (#23).
+2026-05-15 17:09:11.319 +0800
+Template added /partials
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 21 ms
+
+Change detected, rebuilding site (#24).
+2026-05-15 17:09:31.820 +0800
+Template added /partials/extend_head.html
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 21 ms
+
+Change detected, rebuilding site (#25).
+2026-05-15 17:10:15.814 +0800
+Template added /partials/head.html
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 15 ms
+
+Change detected, rebuilding site (#26).
+2026-05-15 17:13:36.311 +0800
+Asset changed /css/extended/custom.css
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 6 ms
+
+Change detected, rebuilding site (#27).
+2026-05-15 17:14:47.522 +0800
+Template changed /partials/head.html
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 25 ms
+
+Change of config file detected, rebuilding site (#28).
+2026-05-15 17:17:48.811 +0800
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Rebuilt in 151 ms
+
+Change detected, rebuilding site (#29).
+2026-05-15 17:20:06.313 +0800
+Template changed /partials/extend_head.html
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 14 ms
+
+Change detected, rebuilding site (#30).
+2026-05-15 17:20:10.525 +0800
+Template changed /partials/head.html
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 27 ms
+
+Change detected, rebuilding site (#31).
+2026-05-15 17:20:50.822 +0800
+Template changed /partials/extend_head.html
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 22 ms
+
+Change of Static files detected, rebuilding site (#32).
+2026-05-15 17:30:06.811 +0800
+Syncing /favicon.ico to /
+
+Change detected, rebuilding site (#33).
+2026-05-15 17:30:10.312 +0800
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Rebuilt in 206 ms
+
+Change of config file detected, rebuilding site (#34).
+2026-05-15 17:30:43.311 +0800
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Rebuilt in 212 ms
+
+Change of Static files detected, rebuilding site (#35).
+2026-05-15 17:39:58.312 +0800
+Syncing /favicon-96x96.png to /
+
+Change of Static files detected, rebuilding site (#36).
+2026-05-15 17:40:01.812 +0800
+Syncing /web-app-manifest-192x192.png to /
+
+Change of Static files detected, rebuilding site (#37).
+2026-05-15 17:40:03.312 +0800
+Syncing /web-app-manifest-512x512.png to /
+
+Change of Static files detected, rebuilding site (#38).
+2026-05-15 17:40:10.812 +0800
+Syncing /apple-touch-icon.png to /
+
+Change of Static files detected, rebuilding site (#39).
+2026-05-15 17:42:52.663 +0800
+Syncing /favicon.svg to /
+
+Change detected, rebuilding site (#40).
+2026-05-15 17:42:54.813 +0800
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Rebuilt in 231 ms
+
+Change of config file detected, rebuilding site (#41).
+2026-05-15 17:43:35.811 +0800
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Rebuilt in 247 ms
+
+Change detected, rebuilding site (#42).
+2026-05-15 17:48:26.026 +0800
+Asset changed /css/extended/custom.css
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 25 ms
+
+Change detected, rebuilding site (#43).
+2026-05-15 17:49:42.524 +0800
+Asset changed /css/extended/custom.css
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 22 ms
+
+Change detected, rebuilding site (#44).
+2026-05-15 17:52:33.822 +0800
+Template changed /partials/extend_head.html
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 19 ms
+
+Change detected, rebuilding site (#45).
+2026-05-15 17:53:23.320 +0800
+Template added /partials/header.html
+ERROR Rebuild failed: render: [en v1.0.0 guest] failed to render pages: render of "/var/www/myblog/content/posts/测试文章1.md" failed: "/var/www/myblog/themes/PaperMod/layouts/baseof.html:24:7": execute of template failed at <partialCached "header.html" . .Page>: error calling partialCached: "/var/www/myblog/layouts/partials/header.html:18:12": execute of template failed at <partial "menu.html" .>: error calling partial: partial "menu.html" not found
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 24 ms
+
+Change detected, rebuilding site (#46).
+2026-05-15 17:53:56.336 +0800
+Template changed /partials/header.html
+Template changed /baseof.html
+ERROR Rebuild failed: logged 1 error(s)
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 33 ms
+
+Change detected, rebuilding site (#47).
+2026-05-15 17:56:13.822 +0800
+Template changed /partials/extend_head.html
+ERROR Rebuild failed: logged 2 error(s)
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 24 ms
+
+Change detected, rebuilding site (#48).
+2026-05-15 17:59:01.822 +0800
+Template changed /partials/extend_head.html
+ERROR Rebuild failed: logged 3 error(s)
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 24 ms
+
+Change detected, rebuilding site (#49).
+2026-05-15 18:00:50.320 +0800
+Template changed /partials/extend_head.html
+ERROR Rebuild failed: logged 4 error(s)
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 20 ms
+
+Change detected, rebuilding site (#50).
+2026-05-15 18:03:10.322 +0800
+Template changed /partials/extend_head.html
+ERROR Rebuild failed: logged 5 error(s)
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 20 ms
+
+Change detected, rebuilding site (#51).
+2026-05-15 18:09:35.820 +0800
+Template changed /partials/extend_head.html
+ERROR Rebuild failed: logged 6 error(s)
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 21 ms
+
+Change detected, rebuilding site (#52).
+2026-05-15 18:11:06.044 +0800
+Template added /partials/footer.html
+ERROR Rebuild failed: logged 7 error(s)
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 30 ms
+
+Change of config file detected, rebuilding site (#53).
+2026-05-15 18:13:16.312 +0800
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Rebuilt in 274 ms
+
+Change detected, rebuilding site (#54).
+2026-05-15 18:17:56.325 +0800
+Template changed /partials/extend_head.html
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 26 ms
+
+Change of Static files detected, rebuilding site (#55).
+2026-05-15 20:03:55.312 +0800
+Syncing /robots.txt to /
+
+Change of Static files detected, rebuilding site (#56).
+2026-05-15 20:04:47.811 +0800
+Syncing /robots.txt to /
+
+Change of Static files detected, rebuilding site (#57).
+2026-05-15 20:11:28.311 +0800
+Syncing /robots.txt to /
+
+Change detected, rebuilding site (#58).
+2026-05-15 20:14:37.832 +0800
+Template changed /robots.txt
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 39 ms
+
+Change of config file detected, rebuilding site (#59).
+2026-05-15 21:50:24.311 +0800
+ERROR Failed to reload config: failed to load config: "/var/www/myblog/hugo.toml:1:1": unmarshal failed: toml: table params already exists
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Rebuilt in 206 ms
+
+Change of config file detected, rebuilding site (#60).
+2026-05-15 23:08:37.311 +0800
+ERROR Failed to reload config: failed to load config: "/var/www/myblog/hugo.toml:1:1": unmarshal failed: toml: table params already exists
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Rebuilt in 183 ms
+
+Change of config file detected, rebuilding site (#61).
+2026-05-15 23:22:15.312 +0800
+ERROR Failed to reload config: failed to load config: "/var/www/myblog/hugo.toml:1:5": unmarshal failed: toml: expected character =
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Rebuilt in 201 ms
+
+Change of config file detected, rebuilding site (#62).
+2026-05-15 23:22:54.812 +0800
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Rebuilt in 291 ms
+
+Change detected, rebuilding site (#63).
+2026-05-15 23:32:17.393 +0800
+Source changed /about.md
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 71 ms
+
+Change detected, rebuilding site (#64).
+2026-05-15 23:40:26.360 +0800
+Source changed /about.md
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 78 ms
+
+Change detected, rebuilding site (#65).
+2026-05-15 23:42:28.352 +0800
+Source changed /about.md
+WARN  Raw HTML omitted while rendering "/var/www/myblog/content/about.md"; see https://gohugo.io/getting-started/configuration-markup/#rendererunsafe
+You can suppress this warning by adding the following to your site configuration:
+ignoreLogs = ['warning-goldmark-raw-html']
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 49 ms
+
+Change detected, rebuilding site (#66).
+2026-05-15 23:49:09.074 +0800
+Source changed /posts/文章模板.md
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 73 ms
+
+Change of config file detected, rebuilding site (#67).
+2026-05-15 23:50:28.311 +0800
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Rebuilt in 335 ms
+adding created directory to watchlist /var/www/myblog/layouts/_default
+
+Change detected, rebuilding site (#68).
+2026-05-15 23:52:45.385 +0800
+Template added /_default
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 74 ms
+
+Change detected, rebuilding site (#69).
+2026-05-15 23:52:58.368 +0800
+Template added /_default/list.html
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 78 ms
+
+Change detected, rebuilding site (#70).
+2026-05-15 23:55:25.873 +0800
+Template changed /_default/list.html
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 67 ms
+
+Change of config file detected, rebuilding site (#71).
+2026-05-16 11:09:30.813 +0800
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Rebuilt in 490 ms
+
+Change detected, rebuilding site (#72).
+2026-05-16 11:10:33.963 +0800
+Source changed /search.md
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 86 ms
+
+Change detected, rebuilding site (#73).
+2026-05-16 11:43:47.432 +0800
+Template added /partials/comments.htm
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 86 ms
+
+Change detected, rebuilding site (#74).
+2026-05-16 11:44:07.873 +0800
+Template added /_default/single.html
+ERROR Rebuild failed: render: [zh-cn v1.0.0 guest] failed to render pages: render of "/var/www/myblog/content/about.md" failed: "/var/www/myblog/layouts/_default/single.html:2:6": execute of template failed at <partial "single.html" .>: error calling partial: partial "single.html" not found
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 56 ms
+
+Change of config file detected, rebuilding site (#75).
+2026-05-16 11:45:26.312 +0800
+ERROR render: [zh-cn v1.0.0 guest] failed to render pages: render of "/var/www/myblog/content/about.md" failed: "/var/www/myblog/layouts/_default/single.html:2:6": execute of template failed: template: single.html:2:6: executing "main" at <partial "single.html" .>: error calling partial: partial "single.html" not found
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Rebuilt in 576 ms
+
+Change detected, rebuilding site (#76).
+2026-05-16 11:46:07.410 +0800
+Template changed /_default/single.html
+Template changed /_default/single.html
+ERROR Rebuild failed: logged 1 error(s)
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 87 ms
+
+Change detected, rebuilding site (#77).
+2026-05-16 11:52:33.888 +0800
+Template changed /_default/single.html
+ERROR Rebuild failed: logged 2 error(s)
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 96 ms
+
+Change detected, rebuilding site (#78).
+2026-05-16 11:59:39.390 +0800
+Template changed /_default/single.html
+Template changed /single.html
+ERROR Rebuild failed: logged 3 error(s)
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 80 ms
+
+Change detected, rebuilding site (#79).
+2026-05-16 12:00:10.891 +0800
+Template added /_default/_index.md
+ERROR Rebuild failed: logged 4 error(s)
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 73 ms
+adding created directory to watchlist /var/www/myblog/layouts/_default
+
+Change detected, rebuilding site (#80).
+2026-05-16 12:01:34.418 +0800
+Template added /_default
+ERROR Rebuild failed: logged 5 error(s)
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 127 ms
+
+Change detected, rebuilding site (#81).
+2026-05-16 12:01:41.859 +0800
+Template changed /_default/single.html
+ERROR Rebuild failed: render: [zh-cn v1.0.0 guest] failed to render pages: render of "/var/www/myblog/content/about.md" failed: "/var/www/myblog/layouts/_default/single.html:1:4": execute of template failed at <partial "single.html" .>: error calling partial: partial "single.html" not found
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 55 ms
+
+Change detected, rebuilding site (#82).
+2026-05-16 12:02:03.361 +0800
+Template changed /_default/single.html
+Template changed /_default/single.html
+ERROR Rebuild failed: render: [zh-cn v1.0.0 guest] failed to render pages: render of "/var/www/myblog/content/about.md" failed: execute of template failed at <partial "single.html" .>: error calling partial: partial "single.html" not found
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 52 ms
+
+Change detected, rebuilding site (#83).
+2026-05-16 12:02:09.870 +0800
+Template added /_default/_index.md
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 57 ms
+
+Change of config file detected, rebuilding site (#84).
+2026-05-16 12:42:43.812 +0800
+WARN  found no layout file for "html" for kind "page": You should create a template file which matches Hugo Layouts Lookup Rules for this combination.
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Rebuilt in 354 ms
+
+Change detected, rebuilding site (#85).
+2026-05-16 12:47:36.903 +0800
+Template added /partials/extend_footer.html
+WARN  found no layout file for "html" for kind "page": You should create a template file which matches Hugo Layouts Lookup Rules for this combination.
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 82 ms
+
+Change detected, rebuilding site (#86).
+2026-05-16 12:50:48.871 +0800
+Template changed /partials/comments.htm
+Template added /partials/comments.htm.tabby-upload
+WARN  found no layout file for "html" for kind "page": You should create a template file which matches Hugo Layouts Lookup Rules for this combination.
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 67 ms
+
+Change detected, rebuilding site (#87).
+2026-05-16 12:52:48.864 +0800
+Template changed /partials/extend_footer.html
+WARN  found no layout file for "html" for kind "page": You should create a template file which matches Hugo Layouts Lookup Rules for this combination.
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 54 ms
+
+Change detected, rebuilding site (#88).
+2026-05-16 12:55:43.374 +0800
+Template added /_index.md
+WARN  File "" not found, skipping.
+WARN  found no layout file for "html" for kind "page": You should create a template file which matches Hugo Layouts Lookup Rules for this combination.
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 77 ms
+
+Change of config file detected, rebuilding site (#89).
+2026-05-16 12:58:56.813 +0800
+WARN  found no layout file for "html" for kind "page": You should create a template file which matches Hugo Layouts Lookup Rules for this combination.
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Rebuilt in 382 ms
+
+Change of config file detected, rebuilding site (#90).
+2026-05-16 13:09:40.811 +0800
+WARN  found no layout file for "html" for kind "page": You should create a template file which matches Hugo Layouts Lookup Rules for this combination.
+WARN  Raw HTML omitted while rendering "/var/www/myblog/content/about.md"; see https://gohugo.io/getting-started/configuration-markup/#rendererunsafe
+You can suppress this warning by adding the following to your site configuration:
+ignoreLogs = ['warning-goldmark-raw-html']
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Rebuilt in 481 ms
+
+Change detected, rebuilding site (#91).
+2026-05-16 13:18:05.312 +0800
+ERROR Failed to reload config: failed to load modules: module "PaperMod" not found in "/var/www/myblog/themes/PaperMod"; either add it as a Hugo Module or store it in "/var/www/myblog/themes".: module does not exist
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Rebuilt in 265 ms
+
+Change of config file detected, rebuilding site (#92).
+2026-05-16 13:22:58.311 +0800
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Rebuilt in 631 ms
+
+Change of config file detected, rebuilding site (#93).
+2026-05-16 13:28:22.812 +0800
+ERROR Failed to reload config: failed to load config: "/var/www/myblog/hugo.toml:1:1": unmarshal failed: toml: table params already exists
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Rebuilt in 281 ms
+
+Change of config file detected, rebuilding site (#94).
+2026-05-16 13:30:47.811 +0800
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Rebuilt in 589 ms
+
+Change detected, rebuilding site (#95).
+2026-05-16 14:12:49.443 +0800
+Source changed /posts/hugo主题更新计划.md
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 119 ms
+
+Change detected, rebuilding site (#96).
+2026-05-16 14:15:06.312 +0800
+Source changed /posts/hugo主题更新计划.md
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 86 ms
+
+Change detected, rebuilding site (#97).
+2026-05-16 14:15:06.906 +0800
+Source changed /posts/hugo主题更新计划.md
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 101 ms
+
+Change detected, rebuilding site (#98).
+2026-05-16 14:18:49.902 +0800
+Source changed /posts/hugo主题更新计划.md
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 86 ms
+
+Change detected, rebuilding site (#99).
+2026-05-16 14:20:25.406 +0800
+Source changed /posts/hugo主题更新计划.md
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Total in 93 ms
+
+Change of config file detected, rebuilding site (#100).
+2026-05-16 14:21:42.312 +0800
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Rebuilt in 747 ms
+
+Change of config file detected, rebuilding site (#101).
+2026-05-16 14:26:57.312 +0800
+ERROR Failed to read Git log: fatal: your current branch 'master' does not have any commits yet
+ERROR logged 1 error(s)
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Rebuilt in 714 ms
+
+Change of config file detected, rebuilding site (#102).
+2026-05-16 14:30:26.811 +0800
+Web Server is available at http://localhost:46069/ (bind address 0.0.0.0)
+Rebuilt in 557 ms
+ilable at http://localhost:1313/ (bind address 0.0.0.0)
+Total in 108 ms
+
+Change of config file detected, rebuilding site (#104).
+2026-05-16 14:21:42.298 +0800
+Web Server is available at http://localhost:1313/ (bind address 0.0.0.0)
+Rebuilt in 568 ms
+
+Change of config file detected, rebuilding site (#105).
+2026-05-16 14:26:57.297 +0800
+ERROR Failed to read Git log: fatal: your current branch 'master' does not have any commits yet
+ERROR logged 1 error(s)
+Web Server is available at http://localhost:1313/ (bind address 0.0.0.0)
+Rebuilt in 552 ms
+
+Change of config file detected, rebuilding site (#106).
+2026-05-16 14:30:26.797 +0800
+Web Server is available at http://localhost:1313/ (bind address 0.0.0.0)
+Rebuilt in 770 ms

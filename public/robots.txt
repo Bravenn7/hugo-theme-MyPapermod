@@ -1,0 +1,23 @@
+# 禁止所有搜索引擎抓取整个网站
+User-agent: *
+Disallow: /
+
+# 禁止百度爬虫
+User-agent: Baiduspider
+Disallow: /
+
+# 禁止 Google 爬虫
+User-agent: Googlebot
+Disallow: /
+
+# 禁止必应爬虫
+User-agent: bingbot
+Disallow: /
+
+# 禁止头条搜索
+User-agent: Bytespider
+Disallow: /
+
+# 禁止 360 搜索
+User-agent: 360Spider
+Disallow: /

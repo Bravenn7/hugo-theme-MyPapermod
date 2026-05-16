@@ -1,0 +1,74 @@
+baseURL = "http://8.148.153.119/"
+languageCode = "zh-cn"
+title = "橘花小站"
+theme = "PaperMod"
+defaultContentLanguage = "zh-cn"
+
+# 启用 Git 信息（自动获取文件的最后修改时间）
+# enableGitInfo = true
+
+# 配置 lastmod 的获取优先级
+[frontmatter]
+  lastmod = [':git', 'lastmod', ':fileModTime', ':default']
+
+# 输出格式（搜索需要）
+outputs = ["HTML", "RSS", "JSON"]
+
+# 菜单配置
+[menu]
+  [[menu.main]]
+    identifier = "home"
+    name = "首页"
+    url = "/"
+    weight = 10
+
+  [[menu.main]]
+    identifier = "posts"
+    name = "文章"
+    url = "/posts/"
+    weight = 20
+
+  [[menu.main]]
+    identifier = "categories"
+    name = "分类"
+    url = "/categories/"
+    weight = 30
+
+  [[menu.main]]
+    identifier = "tags"
+    name = "标签"
+    url = "/tags/"
+    weight = 40
+
+  [[menu.main]]
+    identifier = "about"
+    name = "关于"
+    url = "/about/"
+    weight = 50
+
+  [[menu.main]]
+    identifier = "search"
+    name = "搜索"
+    url = "/search/"
+    weight = 60
+
+# 参数配置（合并所有 params）
+[params]
+  enableSearch = true
+
+  # 显示最后修改时间
+  ShowLastMod = true
+  ShowLastModLabel = true
+  
+  [params.assets]
+    favicon = "favicon.svg"
+
+  [params.footer]
+    icp = "鄂ICP备2025103272号"
+    startDate = "2025-03-30"
+
+# 允许渲染 HTML
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
