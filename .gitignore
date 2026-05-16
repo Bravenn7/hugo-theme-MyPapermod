@@ -1,14 +1,28 @@
-# 生成的文件
+# Hugo 生成的文件
 /public/
 /resources/
 /.hugo_build.lock
 
-# 备份文件
+# 备份目录
 /layouts_backup/
 
-# 日志文件
+# 日志
 hugo.log
+*.log
+
+# 主题（如果你不想上传主题，可以取消注释）
+# /themes/
+
+# 本地配置（如有敏感信息）
+# config.local.toml
 
 # 系统文件
 .DS_Store
 Thumbs.db
+.idea/
+.vscode/
+
+# 临时文件
+*.tmp
+*.bak
+*.swp
